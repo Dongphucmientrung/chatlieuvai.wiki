@@ -1,4 +1,4 @@
-Bạn đã từng nghe nhiều người nhắc đến chất liệu vải chống thấm nước. Vậy bạn có biết vải chống thấm nước là gì? Các loại vải chống thấm nước có trên thị trường cùng với những ứng dụng của chúng không? Đọc ngay những nội dung dưới đây để có thông tin hữu ích cho mình bạn nhé!  
+Bạn đã từng nghe nhiều người nhắc đến chất liệu [vải chống thấm nước](https://github.com/Dongphucmientrung/chatlieuvai/wiki/Nh%E1%BB%AFng-Th%C3%B4ng-Tin-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt-V%E1%BB%81-V%E1%BA%A3i-Ch%E1%BB%91ng-Th%E1%BA%A5m-N%C6%B0%E1%BB%9Bc). Vậy bạn có biết vải chống thấm nước là gì? Các loại vải chống thấm nước có trên thị trường cùng với những ứng dụng của chúng không? Đọc ngay những nội dung dưới đây để có thông tin hữu ích cho mình bạn nhé!  
 
 ## Vải Không Thấm Nước Là Gì?
 ✓ Vải không thấm nước - tên tiếng Anh là Mackintosh. Đúng như tên gọi, đây là loại vải có lớp phủ chống thấm nước, thông thường thành phần gồm: polyurethane, PVC, PE, TPE, silicon và sáp.
