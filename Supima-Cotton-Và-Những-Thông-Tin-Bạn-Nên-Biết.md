@@ -1,4 +1,4 @@
-Supima cotton được xem như là loại vải Cotton quý hiếm được ưa chuộng trên toàn cầu, thuyết phục cả những khách hàng khó tính nhất. Cùng Đồng Phục Miền Trung tìm hiểu chi tiết về chất liệu này bạn nhé!
+[Supima Cotton](https://github.com/Dongphucmientrung/chatlieuvai/wiki/Supima-Cotton-V%C3%A0-Nh%E1%BB%AFng-Th%C3%B4ng-Tin-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt) được xem như là loại vải Cotton quý hiếm được ưa chuộng trên toàn cầu, thuyết phục cả những khách hàng khó tính nhất. Cùng Đồng Phục Miền Trung tìm hiểu chi tiết về chất liệu này bạn nhé!
 
 
 ## Supima Cotton Là Gì?
