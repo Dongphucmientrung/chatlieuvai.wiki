@@ -1,4 +1,4 @@
-Lựa chọn giữa việc in và thêu logo lên áo đồng phục là điều mà đông đảo khách hàng quan tâm khi nói đến nhu cầu may đồng phục. Để giúp bạn có thể giải đáp nỗi băn khoăn của mình, hãy đọc ngay những thông tin được cập nhật dưới đây nhé!
+Lựa chọn giữa việc [in và thêu logo lên áo đồng phục](https://github.com/Dongphucmientrung/chatlieuvai/wiki/In-V%C3%A0-Th%C3%AAu-Logo-L%C3%AAn-%C3%81o-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c) là điều mà đông đảo khách hàng quan tâm khi nói đến nhu cầu may đồng phục. Để giúp bạn có thể giải đáp nỗi băn khoăn của mình, hãy đọc ngay những thông tin được cập nhật dưới đây nhé!
 
 ## 1. Tìm Hiểu Chung Về Hình Thức In - Thêu Logo Lên Áo Đồng Phục
 Như lý do đã nói trên, việc lựa chọn nên in hay thêu logo lên áo đồng phục là vấn đề nan giải mà rất nhiều người gặp phải. Trước khi đưa ra lựa chọn, mời bạn cùng tìm hiểu chung về 2 hình thức trên.
