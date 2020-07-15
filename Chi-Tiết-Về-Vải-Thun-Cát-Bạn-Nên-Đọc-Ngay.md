@@ -1,4 +1,4 @@
-Vải thun cát là cái tên nghe khá quen thuộc với hầu hết mọi người. Tuy nhiên, nhiều người vẫn còn xa lạ với chất liệu này. Cùng Đồng Phục Miền Trung đọc ngay những thông tin bên dưới đây để rõ hơn về vải thun cát bạn nhé!
+[Vải thun cát](https://github.com/Dongphucmientrung/chatlieuvai/wiki/Chi-Ti%E1%BA%BFt-V%E1%BB%81-V%E1%BA%A3i-Thun-C%C3%A1t-B%E1%BA%A1n-N%C3%AAn-%C4%90%E1%BB%8Dc-Ngay) là cái tên nghe khá quen thuộc với hầu hết mọi người. Tuy nhiên, nhiều người vẫn còn xa lạ với chất liệu này. Cùng Đồng Phục Miền Trung đọc ngay những thông tin bên dưới đây để rõ hơn về vải thun cát bạn nhé!
 
 ## Vải Thun Cát Là Gì? Đặc Điểm Vải Thun Cát
 ✓ Vải thun cát được nhắc đến với rất nhiều cái tên như: thun cát hàn, thun cát misa, thun cát len... Loại vải này được thị trường ưa chuộng vì chất liệu và màu sắc vải khá đa dạng. Đặc biệt, sản phẩm làm từ chất liệu này mặc rất thoải mái, chất liệu lạ và mang đến sự sang trọng cho trang phục.
