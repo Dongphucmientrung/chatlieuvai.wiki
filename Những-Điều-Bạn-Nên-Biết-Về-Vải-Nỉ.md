@@ -1,4 +1,4 @@
-Vải nỉ là chất liệu thường được sử dụng để may các trang phục cho mùa đông lạnh cùng với những món đồ handmade xinh xắn. Tuy nhiên, không phải ai cũng biết rõ về loại vải này. Cùng Đồng Phục Miền Trung tìm hiểu chi tiết về vải nỉ bạn nhé!
+[Vải nỉ](https://github.com/Dongphucmientrung/chatlieuvai/wiki/Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt-V%E1%BB%81-V%E1%BA%A3i-N%E1%BB%89) là chất liệu thường được sử dụng để may các trang phục cho mùa đông lạnh cùng với những món đồ handmade xinh xắn. Tuy nhiên, không phải ai cũng biết rõ về loại vải này. Cùng Đồng Phục Miền Trung tìm hiểu chi tiết về vải nỉ bạn nhé!
 
 ## Vải Nỉ Là Gì?
 ✔ Vải nỉ là gì? Đây là câu hỏi mà nhiều người sẽ quan tâm và cần tìm lời giải đáp bởi các sản phẩm làm từ chất liệu này ngày càng nhiều hơn.
