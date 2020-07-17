@@ -1,4 +1,4 @@
-Bạn đang quan tâm về tên các loại vải thun thông dụng nhất trên thị trường hiện nay. Vậy đừng bỏ qua những thông tin chia sẻ được cập nhật dưới đây nhé!
+Bạn đang quan tâm về [tên các loại vải thun thông dụng nhất](https://github.com/Dongphucmientrung/chatlieuvai/wiki/C%E1%BA%ADp-Nh%E1%BA%ADt-T%C3%AAn-C%C3%A1c-Lo%E1%BA%A1i-V%E1%BA%A3i-Thun-%C4%90%C6%B0%E1%BB%A3c-S%E1%BB%AD-D%E1%BB%A5ng-Nhi%E1%BB%81u-Nh%E1%BA%A5t-Hi%E1%BB%87n-Nay) trên thị trường hiện nay. Vậy đừng bỏ qua những thông tin chia sẻ được cập nhật dưới đây nhé!
 
 Thun là loại vải co giãn có đặc tính mềm mại và giá cả hợp lí. Trên thị trường may mặc hiện nay, vải thun được chia thành 3 loại chính là: thun cotton, thun cá sấu và thun lạnh. 
 
@@ -61,9 +61,11 @@ Loại vải này được sử dụng chủ yêu trong may áo thun đồng ph�
 * Bề mặt trơn mịn, mát lạnh
 * Độ bền cao
 * Khả năng thấm hút tốt, mang lại sự thoáng mát cho người mặc.
-* Nhược điểm vải:
+
+Nhược điểm vải:
 * Thành phần từ PE/nilon nên mặc sẽ khá nóng
 * Những sản phẩm làm từ chất liệu nilon nếu gặp nhiệt độ cao sẽ dễ bị co, nhão ra.
+
 Trên đây là tổng hợp tên các loại vải thun phổ biến trên thị trường hiện nay. Hi vọng những cập nhật trên của chúng tôi sẽ hữu ích với bạn, giúp bạn hiểu rõ hơn về chất liệu thun và dễ dàng tìm được những chất liệu đẹp và phù hợp nhất với nhu cầu của mình.
 
 Nguồn: https://dongphucmientrung.vn/ten-cac-loai-vai-thun.aspx
