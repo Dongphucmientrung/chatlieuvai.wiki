@@ -1,4 +1,4 @@
-Vải bố hay còn có tên là vải canvas ngày nay được sử dụng khá phổ biến. Nếu bạn quan tâm đến chất liệu vải này thì đừng bỏ qua những thông tin cập nhật bên dưới nhé!
+Vải bố hay còn có tên là [vải canvas](https://github.com/Dongphucmientrung/chatlieuvai/wiki/Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt-V%E1%BB%81-V%E1%BA%A3i-Canvas) ngày nay được sử dụng khá phổ biến. Nếu bạn quan tâm đến chất liệu vải này thì đừng bỏ qua những thông tin cập nhật bên dưới nhé!
 
 ## Chất Liệu Vải Canvas Là Gì?
 Vải canvas là tên gọi của những loại vải được dệt từ cây gai dầu, vải này được thị trường biết đến với một cái tên khác là vải bố. Sợi vải canvas được dệt thủ công hoặc bằng máy dạng lưới có độ bền chắc chắn được đánh giá cao.
