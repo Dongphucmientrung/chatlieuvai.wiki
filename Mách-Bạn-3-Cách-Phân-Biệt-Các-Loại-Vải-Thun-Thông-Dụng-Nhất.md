@@ -1,4 +1,4 @@
-Với nhiều người, việc phân biệt các loại vải thun không phải là dễ dàng. Hiểu được vấn đề đó, bài viết này sẽ hướng dẫn bạn 3 cách phân biệt các loại vải thun thông dụng nhất trên thị trường hiện nay. Cùng đọc ngay nhé!
+Với nhiều người, việc phân biệt các loại vải thun không phải là dễ dàng. Hiểu được vấn đề đó, bài viết này sẽ hướng dẫn bạn [3 cách phân biệt các loại vải thun](https://github.com/Dongphucmientrung/chatlieuvai/wiki/M%C3%A1ch-B%E1%BA%A1n-3-C%C3%A1ch-Ph%C3%A2n-Bi%E1%BB%87t-C%C3%A1c-Lo%E1%BA%A1i-V%E1%BA%A3i-Thun-Th%C3%B4ng-D%E1%BB%A5ng-Nh%E1%BA%A5t) thông dụng nhất trên thị trường hiện nay. Cùng đọc ngay nhé!
 
 ## Vải Thun Là Gì?
 
