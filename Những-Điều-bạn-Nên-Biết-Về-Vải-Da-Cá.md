@@ -1,4 +1,4 @@
-Vải da cá là gì? Chất liệu này có đặc điểm và ứng dụng như thế nào? Cùng Đồng Phục Miền Trung đọc ngay những chia sẻ dưới đây để cập nhật cho mình những thông tin hữu ích bạn nhé!
+[Vải da cá là gì?](https://github.com/Dongphucmientrung/chatlieuvai/wiki/Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-b%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt-V%E1%BB%81-V%E1%BA%A3i-Da-C%C3%A1) Chất liệu này có đặc điểm và ứng dụng như thế nào? Cùng Đồng Phục Miền Trung đọc ngay những chia sẻ dưới đây để cập nhật cho mình những thông tin hữu ích bạn nhé!
 
 ## Vải Da Cá Là Gì?__
 Vải da cá hay vải thun da cá  hay vải vảy cá là chất liệu may mặc được đưa vào sử dụng nhiều ở Pháp từ những năm đầu của Thế kỷ 19, sau đó phổ biến sang các nước khác. 
